@@ -1,0 +1,55 @@
+<resources>
+    <string name="app_name">KPM Manager</string>
+
+    <!-- KPM Manager -->
+    <string name="kpm_manager_title">KernelPatch Module Manager</string>
+    <string name="superkey_section">Authentication</string>
+    <string name="superkey_hint">Enter Superkey or \'su\'</string>
+    <string name="check_connection">Check Connection</string>
+    <string name="module_operations">Module Operations</string>
+    <string name="load_module">Load Module</string>
+    <string name="refresh_list">Refresh</string>
+    <string name="loaded_modules">Loaded Modules</string>
+    <string name="no_modules_loaded">No modules loaded</string>
+
+    <!-- Module Item -->
+    <string name="loaded">Loaded</string>
+    <string name="view_info">Info</string>
+    <string name="control">Control</string>
+    <string name="unload">Unload</string>
+
+    <!-- Status Messages -->
+    <string name="status_not_connected">Not connected to KernelPatch</string>
+    <string name="status_connected">Connected to KernelPatch v%s</string>
+    <string name="status_checking">Checking connection…</string>
+    <string name="status_error">Error: %s</string>
+
+    <!-- Dialogs -->
+    <string name="load_module_title">Load KPM Module</string>
+    <string name="select_module_file_hint">Click \"Select File\" to choose a module file (.kpm)</string>
+    <string name="module_args_hint">Module arguments (optional)</string>
+    <string name="cancel">Cancel</string>
+    <string name="load">Load</string>
+    <string name="select_file">Select File</string>
+    <string name="confirm_unload_title">Unload Module</string>
+    <string name="confirm_unload_message">Are you sure you want to unload module \'%s\'?</string>
+    <string name="unload_confirm">Unload</string>
+
+    <string name="module_info_title">Module Information</string>
+    <string name="module_control_title">Control Module</string>
+    <string name="control_args_hint">Control arguments</string>
+    <string name="send">Send</string>
+
+    <!-- Success/Error Messages -->
+    <string name="module_loaded_success">Module loaded successfully</string>
+    <string name="module_unloaded_success">Module unloaded successfully</string>
+    <string name="module_load_failed">Failed to load module: %s</string>
+    <string name="module_unload_failed">Failed to unload module: %s</string>
+    <string name="module_control_failed">Failed to control module: %s</string>
+    <string name="superkey_required">Please enter superkey first</string>
+    <string name="module_path_required">Module path is required</string>
+    <string name="control_args_required">Control arguments are required</string>
+
+    <!-- Permissions -->
+    <string name="storage_permission_required">Storage permission is required to select module files</string>
+</resources>

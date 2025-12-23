@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportHeight="108"
+    android:viewportWidth="108">
+    <!-- Shield outline -->
+    <path
+        android:fillColor="#1565C0"
+        android:pathData="M54,22
+            C54,22 30,28 30,28
+            L30,52
+            C30,68 40,80 54,86
+            C68,80 78,68 78,52
+            L78,28
+            C78,28 54,22 54,22z" />
+    <!-- Shield inner -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,26
+            C54,26 34,31 34,31
+            L34,52
+            C34,65 42,75 54,80
+            C66,75 74,65 74,52
+            L74,31
+            C74,31 54,26 54,26z" />
+    <!-- CPU/Chip center -->
+    <path
+        android:fillColor="#1976D2"
+        android:pathData="M46,44h16v16h-16z" />
+    <!-- CPU pins top -->
+    <path
+        android:fillColor="#1976D2"
+        android:pathData="M49,40h2v4h-2z" />
+    <path
+        android:fillColor="#1976D2"
+        android:pathData="M53,40h2v4h-2z" />
+    <path
+        android:fillColor="#1976D2"
+        android:pathData="M57,40h2v4h-2z" />
+    <!-- CPU pins bottom -->
+    <path
+        android:fillColor="#1976D2"
+        android:pathData="M49,60h2v4h-2z" />
+    <path
+        android:fillColor="#1976D2"
+        android:pathData="M53,60h2v4h-2z" />
+    <path
+        android:fillColor="#1976D2"
+        android:pathData="M57,60h2v4h-2z" />
+    <!-- CPU pins left -->
+    <path
+        android:fillColor="#1976D2"
+        android:pathData="M42,47h4v2h-4z" />
+    <path
+        android:fillColor="#1976D2"
+        android:pathData="M42,51h4v2h-4z" />
+    <path
+        android:fillColor="#1976D2"
+        android:pathData="M42,55h4v2h-4z" />
+    <!-- CPU pins right -->
+    <path
+        android:fillColor="#1976D2"
+        android:pathData="M62,47h4v2h-4z" />
+    <path
+        android:fillColor="#1976D2"
+        android:pathData="M62,51h4v2h-4z" />
+    <path
+        android:fillColor="#1976D2"
+        android:pathData="M62,55h4v2h-4z" />
+    <!-- CPU inner detail -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M50,48h8v8h-8z" />
+</vector>
